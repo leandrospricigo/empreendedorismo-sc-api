@@ -77,6 +77,12 @@ npm run migration:run
 npm run migration:revert
 ```
 
+### Documentacao Swagger
+
+A documentacao interativa da API e gerada pelo Swagger. Com a aplicacao em execucao, acesse:
+
+- http://localhost:3000/api
+
 ## Pacotes e versoes
 
 ### Dependencias
